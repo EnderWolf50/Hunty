@@ -14,11 +14,21 @@ None. The branch is the upstream base unchanged.
 
 ## Build and package
 
-Build command: Not recorded.
+Build command, run from the repository root:
 
-Last verified build: Not recorded.
+```bash
+dotnet restore Hunty/Hunty.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build Hunty/Hunty.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
 
-Deployed copy (manifest file dated 2026-08-12):
+Last verified build: 2026-11-27, commit `f86877847`:
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 1.3.5.2.
+- Package: `Hunty/bin/Release/Hunty/latest.zip`.
+- `latest.zip` SHA-256: `d4f4f6382eb4f6ef0879e4054c78548168117afd7a4fdb8660e7e825227d7e42`.
+
+Earlier deployed copy (manifest file dated 2026-08-12; not redeployed on 2026-11-27):
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 1.3.5.2.
