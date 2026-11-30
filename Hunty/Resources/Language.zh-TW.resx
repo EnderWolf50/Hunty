@@ -84,12 +84,12 @@
         <value>Teleport 插件沒有回應</value>
     </data>
     <data name="WindowTitleCompanion" xml:space="preserve">
-        <value>Hunty 助手</value>
+        <value>Hunty Companion</value>
     </data>
     <data name="WindowTitleConfiguration" xml:space="preserve">
         <value>設定</value>
     </data>
     <data name="WindowTitleXL" xml:space="preserve">
-        <value>Hunty 加大版</value>
+        <value>Hunty XL</value>
     </data>
 </root>
