@@ -1,5 +1,6 @@
 using System;
 using Dalamud.Plugin.Ipc;
+using Hunty.Resources;
 
 namespace Hunty.IPC;
 
@@ -57,7 +58,7 @@ public class TeleportConsumer
         }
         catch
         {
-            Plugin.ChatGui.PrintError("Teleport plugin is not responding");
+            Plugin.ChatGui.PrintError(Language.ErrorTeleportUnavailable);
             return false;
         }
     }

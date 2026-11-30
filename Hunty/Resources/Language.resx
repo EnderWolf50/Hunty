@@ -81,4 +81,16 @@
     <data name="Author" xml:space="preserve">
         <value>Author:</value>
     </data>
+    <data name="ErrorTeleportUnavailable" xml:space="preserve">
+        <value>Teleport plugin is not responding</value>
+    </data>
+    <data name="WindowTitleCompanion" xml:space="preserve">
+        <value>Hunty Companion</value>
+    </data>
+    <data name="WindowTitleConfiguration" xml:space="preserve">
+        <value>Configuration</value>
+    </data>
+    <data name="WindowTitleXL" xml:space="preserve">
+        <value>Hunty XL</value>
+    </data>
 </root>

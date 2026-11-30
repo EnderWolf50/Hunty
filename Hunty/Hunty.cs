@@ -49,6 +49,9 @@ public sealed class Plugin : IDalamudPlugin
     private MainWindow MainWindow;
     private XLWindow XLWindow;
     private CompanionWindow CompanionWindow;
+    private readonly CommandInfo MainCommandInfo;
+    private readonly CommandInfo XLCommandInfo;
+    private readonly CommandInfo CompanionCommandInfo;
 
     public readonly HuntingData HuntingData = null!;
     private uint CurrentJobId;
@@ -67,14 +70,18 @@ public sealed class Plugin : IDalamudPlugin
     {
         Configuration = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
 
-        LanguageChanged(PluginInterface.UiLanguage);
-
         TeleportConsumer = new TeleportConsumer();
 
         ConfigWindow = new ConfigWindow(this);
         MainWindow = new MainWindow(this);
         XLWindow = new XLWindow(this);
         CompanionWindow = new CompanionWindow(this);
+
+        MainCommandInfo = new CommandInfo(OnCommand);
+        XLCommandInfo = new CommandInfo(OnXLCommand);
+        CompanionCommandInfo = new CommandInfo(OnCompanionCommand);
+        LanguageChanged(PluginInterface.UiLanguage);
+
         WindowSystem.AddWindow(ConfigWindow);
         WindowSystem.AddWindow(MainWindow);
         WindowSystem.AddWindow(XLWindow);
@@ -83,22 +90,10 @@ public sealed class Plugin : IDalamudPlugin
         PluginInterface.UiBuilder.Draw += DrawUi;
         PluginInterface.UiBuilder.OpenMainUi += OpenMainWindow;
         PluginInterface.UiBuilder.OpenConfigUi += OpenConfigWindow;
+        CommandManager.AddHandler(CommandName, MainCommandInfo);
+        CommandManager.AddHandler(CommandXL, XLCommandInfo);
+        CommandManager.AddHandler(CommandCompanion, CompanionCommandInfo);
         PluginInterface.LanguageChanged += LanguageChanged;
-
-        CommandManager.AddHandler(CommandName, new CommandInfo(OnCommand)
-        {
-            HelpMessage = Language.HelpMessage
-        });
-
-        CommandManager.AddHandler(CommandXL, new CommandInfo(OnXLCommand)
-        {
-            HelpMessage = Language.HelpMessageXL
-        });
-
-        CommandManager.AddHandler(CommandCompanion, new CommandInfo(OnCompanionCommand)
-        {
-            HelpMessage = Language.HelpMessageCompanion
-        });
 
         try
         {
@@ -138,7 +133,14 @@ public sealed class Plugin : IDalamudPlugin
 
     private void LanguageChanged(string langCode)
     {
-        Language.Culture = new CultureInfo(langCode);
+        Language.Culture = new CultureInfo(langCode == "tw" ? "zh-TW" : langCode);
+
+        ConfigWindow.WindowName = Windows.Config.ConfigWindow.LocalizedTitle;
+        XLWindow.WindowName = Language.WindowTitleXL;
+        CompanionWindow.WindowName = Language.WindowTitleCompanion;
+        MainCommandInfo.HelpMessage = Language.HelpMessage;
+        XLCommandInfo.HelpMessage = Language.HelpMessageXL;
+        CompanionCommandInfo.HelpMessage = Language.HelpMessageCompanion;
     }
 
     private void OnLogin()

@@ -34,7 +34,7 @@ public class CompanionWindow : Window, IDisposable
         { 10003, 60569 }, /* Immortal Flames */
     };
 
-    public CompanionWindow(Plugin plugin) : base("Hunty Companion")
+    public CompanionWindow(Plugin plugin) : base(Language.WindowTitleCompanion)
     {
         SizeConstraints = new WindowSizeConstraints
         {

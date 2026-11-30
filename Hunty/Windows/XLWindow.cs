@@ -19,7 +19,7 @@ public class XLWindow : Window, IDisposable
     private int SelectedArea;
     private string LastArea;
 
-    public XLWindow(Plugin plugin) : base("Hunty XL")
+    public XLWindow(Plugin plugin) : base(Language.WindowTitleXL)
     {
         SizeConstraints = new WindowSizeConstraints
         {

@@ -141,6 +141,15 @@ namespace Hunty.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Teleport plugin is not responding.
+        /// </summary>
+        internal static string ErrorTeleportUnavailable {
+            get {
+                return ResourceManager.GetString("ErrorTeleportUnavailable", resourceCulture);
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to Issues.
         /// </summary>
         internal static string GithubIssues {
@@ -245,6 +254,32 @@ namespace Hunty.Resources {
         internal static string Version {
             get {
                 return ResourceManager.GetString("Version", resourceCulture);
+            }
+        }
+        /// <summary>
+        ///   Looks up a localized string similar to Hunty Companion.
+        /// </summary>
+        internal static string WindowTitleCompanion {
+            get {
+                return ResourceManager.GetString("WindowTitleCompanion", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Configuration.
+        /// </summary>
+        internal static string WindowTitleConfiguration {
+            get {
+                return ResourceManager.GetString("WindowTitleConfiguration", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Hunty XL.
+        /// </summary>
+        internal static string WindowTitleXL {
+            get {
+                return ResourceManager.GetString("WindowTitleXL", resourceCulture);
             }
         }
     }

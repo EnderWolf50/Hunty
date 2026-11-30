@@ -1,0 +1,78 @@
+id	file	line	state	priority	en	terms	zh	note
+bb9e060524	Hunty/HuntingData.cs	89	parser	-				
+ce12d7de3e	Hunty/Hunty.cs	41	preserve	-	/hunty			
+55689c0a43	Hunty/Hunty.cs	42	preserve	-	/huntyxl			
+64ab43cbb1	Hunty/Hunty.cs	43	preserve	-	/huntycompanion			
+c8bef954d5	Hunty/Hunty.cs	47	preserve	-	Hunty			
+f6fcc6fc0e	Hunty/Hunty.cs	63	preserve	-				
+d1fc464905	Hunty/Hunty.cs	65	preserve	-				
+ae59ee0743	Hunty/Hunty.cs	100	log	-	Loading Monsters.			
+f99c276fcd	Hunty/Hunty.cs	102	preserve	-	monsters.json			
+62c9b3ff8b	Hunty/Hunty.cs	108	log	-	There was a problem building the HuntingData.			
+cf54b340e8	Hunty/Hunty.cs	136	preserve	-	tw			Dalamud language code.
+acd96adf2c	Hunty/Hunty.cs	136	preserve	-	zh-TW			Resource culture code.
+8d49fdd7ae	Hunty/Hunty.cs	156	log	-	Logging in on: {0}			
+c8198ae80c	Hunty/Hunty.cs	180	log	-	Job switch: {0}			
+b4740c1f98	Hunty/Hunty.json	4	hardcoded	P0	Time to finish your log?	Hunting Log=討伐筆記#Addon:1880:0	該完成你的討伐筆記了嗎？	
+ed557e25d1	Hunty/Hunty.json	5	hardcoded	P0	Never has it been that easy to finish your hunting log. \n\n+ List of monsters in the same location based on Rank\n+ Clickable coords to open your map on that exact location\n+ Clickable dungeon name to open your duty finder\n+ Easy to switch between Grand Company and Jobs\n+ Automatic selection based on current job	Hunting Log=討伐筆記#Addon:1880:0;Rank=討伐等級#Addon:1883:0;Monster=魔物#Addon:9632:0;Location=地點#Addon:416:0;Coordinates=座標#Addon:14110:0;Map=地圖#Addon:467:0;Dungeons=迷宮#AchievementCategory:59:0;Duty Finder=任務搜尋器#Addon:2500:0;!Easy=簡單#Addon:5666:0;Grand Company=軍隊#Addon:337:0;Class/Job=職業#Addon:294:0	完成討伐筆記從未這麼簡單。\n\n+ 依討伐等級列出同一地點的魔物\n+ 點擊座標即可開啟地圖並定位到該位置\n+ 點擊迷宮名稱即可開啟任務搜尋器\n+ 輕鬆在軍隊與職業之間切換\n+ 依目前職業自動選擇	
+053802b2f2	Hunty/IPC/TeleportConsumer.cs	44	preserve	-	Teleport.ChatMessage			
+509b8be1ec	Hunty/IPC/TeleportConsumer.cs	45	preserve	-	Teleport			
+97432c8b61	Hunty/IPC/TeleportConsumer.cs	49	log	-	Failed to subscribe to Teleport\nReason: {0}			
+18bdb508ee	Hunty/Resources/Language.resx	22	translate	P1	Grand Company	Grand Company=軍隊#Addon:337:0	軍隊	
+0a6e92e498	Hunty/Resources/Language.resx	25	translate	P1	Jobs	Class/Job=職業#Addon:294:0	職業	
+b28d7632ad	Hunty/Resources/Language.resx	28	translate	P1	This character does not have a Grand Company.	Character=角色#Addon:230:0;Grand Company=軍隊#Addon:337:0	此角色尚未加入軍隊。	
+9b6f032eef	Hunty/Resources/Language.resx	31	translate	P1	Monster	Monster=魔物#Addon:9632:0	魔物	
+a5534c576d	Hunty/Resources/Language.resx	34	translate	P1	Done	Complete=已完成#Addon:649:0	已完成	
+169747213a	Hunty/Resources/Language.resx	37	translate	P1	Dungeon	Dungeons=迷宮#AchievementCategory:59:0	迷宮	
+b28e00f9e1	Hunty/Resources/Language.resx	40	translate	P1	Coords	Coordinates=座標#Addon:14110:0	座標	
+ac62aac374	Hunty/Resources/Language.resx	43	translate	P1	Rank	Rank=討伐等級#Addon:1883:0	討伐等級	
+76b8ee892d	Hunty/Resources/Language.resx	46	translate	P1	Opens a small guide book.		開啟小型指南。	glossary: Guide Book=指南
+79291d4323	Hunty/Resources/Language.resx	49	translate	P1	Opens a big guide book.		開啟大型指南。	glossary: Guide Book=指南
+55348a490f	Hunty/Resources/Language.resx	52	translate	P1	Opens a big guide book with hunts grouped by area.	Area=地區#Addon:3152:0	開啟將討伐項目依地區分組的大型指南。	glossary: Guide Book=指南; glossary: Hunts=討伐項目
+b9264d3308	Hunty/Resources/Language.resx	55	translate	P1	Hide finished entries	Complete=已完成#Addon:649:0	隱藏已完成的項目	
+de44b7f953	Hunty/Resources/Language.resx	58	translate	P1	This job has no hunting log.	Class/Job=職業#Addon:294:0;Hunting Log=討伐筆記#Addon:1880:0	此職業沒有討伐筆記。	
+4d0f0f8113	Hunty/Resources/Language.resx	61	translate	P1	This job is done with the hunting log.	Class/Job=職業#Addon:294:0;Complete=已完成#Addon:649:0;Hunting Log=討伐筆記#Addon:1880:0	此職業已完成討伐筆記。	
+a5bb6975f2	Hunty/Resources/Language.resx	64	translate	P1	About		關於	
+7ccb570fce	Hunty/Resources/Language.resx	67	translate	P1	Discord Thread		Discord 討論串	
+03c2d1c324	Hunty/Resources/Language.resx	70	translate	P1	Issues		問題	
+6073c4e2a8	Hunty/Resources/Language.resx	73	translate	P1	Ko-Fi Tip		Ko-Fi 贊助	
+57c5aa3efd	Hunty/Resources/Language.resx	76	translate	P1	Version:		版本：	
+6d4999d57c	Hunty/Resources/Language.resx	79	translate	P1	Discord:		Discord：	
+de54b2c8bf	Hunty/Resources/Language.resx	82	translate	P1	Author:		作者：	
+fdde3a3fa1	Hunty/Resources/Language.resx	85	translate	P1	Teleport plugin is not responding	!Teleport=傳送#Addon:186:0	Teleport 插件沒有回應	
+8937a2b088	Hunty/Resources/Language.resx	88	translate	P1	Hunty Companion	!Companion=搭檔#Addon:3511:0	Hunty 助手	glossary: Hunty Companion=Hunty 助手
+0777be3aaf	Hunty/Resources/Language.resx	91	translate	P1	Configuration		設定	
+63bfcb80bc	Hunty/Resources/Language.resx	94	translate	P1	Hunty XL		Hunty 加大版	glossary: Hunty XL=Hunty 加大版
+e4b5c2e199	Hunty/Windows/CompanionWindow.cs	104	internal-id	-				
+3091af3c37	Hunty/Windows/CompanionWindow.cs	109	internal-id	-				
+e301da7bfe	Hunty/Windows/CompanionWindow.cs	112	internal-id	-				
+94929ed153	Hunty/Windows/CompanionWindow.cs	142	preserve	-	{0} / {1}			
+1b92248a3b	Hunty/Windows/CompanionWindow.cs	150	preserve	-	{0}			
+402146a93c	Hunty/Windows/CompanionWindow.cs	159	preserve	-	{0} {1}			
+2ec132111e	Hunty/Windows/CompanionWindow.cs	164	preserve	-	{0}			
+f16cc29849	Hunty/Windows/Config/ConfigWindow.About.cs	22	internal-id	-	AboutContent			
+c2a39e4bb2	Hunty/Windows/Config/ConfigWindow.About.cs	34	preserve	-	@infi			
+a4a993829a	Hunty/Windows/Config/ConfigWindow.About.cs	45	internal-id	-	AboutBottomBar			
+516cf9ed45	Hunty/Windows/Config/ConfigWindow.About.cs	51	preserve	-	https://discord.com/channels/581875019861328007/1073609754187931808			
+2d97f60068	Hunty/Windows/Config/ConfigWindow.About.cs	59	preserve	-	https://github.com/Infiziert90/Hunty/issues			
+8130a0326e	Hunty/Windows/Config/ConfigWindow.About.cs	67	preserve	-	https://ko-fi.com/infiii			
+bf678d4c61	Hunty/Windows/Config/ConfigWindow.cs	13	internal-id	-	##Eventy			
+42664f9b09	Hunty/Windows/Config/ConfigWindow.cs	30	internal-id	-				
+7bd6fa0af5	Hunty/Windows/MainWindow.cs	27	preserve	-	Hunty			
+9ef731088c	Hunty/Windows/MainWindow.cs	57	internal-id	-				
+53b8636bea	Hunty/Windows/MainWindow.cs	90	preserve	-	{0} {1}			
+f07e018ee3	Hunty/Windows/MainWindow.cs	91	internal-id	-				
+91480c4ada	Hunty/Windows/MainWindow.cs	98	internal-id	-				
+3a6b199364	Hunty/Windows/MainWindow.cs	107	internal-id	-				
+ddd83d4dd3	Hunty/Windows/MainWindow.cs	110	internal-id	-				
+760608ad4f	Hunty/Windows/MainWindow.cs	133	preserve	-	{0} / {1}			
+4a963880eb	Hunty/Windows/MainWindow.cs	142	preserve	-	{0}			
+3b8d22fa2b	Hunty/Windows/MainWindow.cs	151	preserve	-	{0} {1}			
+c8f5685ae1	Hunty/Windows/MainWindow.cs	156	preserve	-	{0}			
+222a96c12a	Hunty/Windows/XLWindow.cs	80	internal-id	-				
+fb8c3a3e59	Hunty/Windows/XLWindow.cs	116	internal-id	-				
+f5d33d08bf	Hunty/Windows/XLWindow.cs	119	internal-id	-				
+3011a761b1	Hunty/Windows/XLWindow.cs	145	preserve	-	{0} / {1}			
+43a8238560	Hunty/Windows/XLWindow.cs	154	preserve	-	{0}			
+d406534432	Hunty/Windows/XLWindow.cs	163	preserve	-	{0} {1}			
+7ef8fd3eb0	Hunty/Windows/XLWindow.cs	168	preserve	-	{0}			

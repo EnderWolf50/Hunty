@@ -2,6 +2,7 @@ using System;
 using System.Numerics;
 using Dalamud.Interface.Utility.Raii;
 using Dalamud.Interface.Windowing;
+using Hunty.Resources;
 
 namespace Hunty.Windows.Config;
 
@@ -9,7 +10,9 @@ public partial class ConfigWindow : Window, IDisposable
 {
     private readonly Plugin Plugin;
 
-    public ConfigWindow(Plugin plugin) : base("Configuration##Eventy")
+    internal static string LocalizedTitle => Language.WindowTitleConfiguration + "##Eventy";
+
+    public ConfigWindow(Plugin plugin) : base(LocalizedTitle)
     {
         Plugin = plugin;
 
