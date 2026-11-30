@@ -2,7 +2,7 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/Infiziert90/Hunty> (remote `origin`, default branch `master`).
+- Upstream: <https://github.com/Infiziert90/Hunty> (remote `upstream`, default branch `master`). The fork is remote `origin`.
 - Base: `e399680632b0bbab42834ec27103784be851644c` ("bump", committed 2025-08-31). No tag. At this commit `Hunty/Hunty.csproj` uses `Dalamud.NET.Sdk/13.0.0` and `Version` 1.3.5.2; `Hunty/Hunty.json` sets no `DalamudApiLevel`.
 - Evidence: the next upstream commit moving `Dalamud.NET.Sdk` is `518f87340357c433f5c0d8ea4af8c8640af1da17` ("- API 14", 2025-12-19), whose first parent is the base. It moves the SDK from `13.0.0` to `14.0.1`.
 - Other remotes compared: none.
