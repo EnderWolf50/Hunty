@@ -81,7 +81,7 @@
         <value>作者：</value>
     </data>
     <data name="ErrorTeleportUnavailable" xml:space="preserve">
-        <value>Teleport 插件沒有回應</value>
+        <value>傳送插件沒有回應</value>
     </data>
     <data name="WindowTitleCompanion" xml:space="preserve">
         <value>Hunty Companion</value>

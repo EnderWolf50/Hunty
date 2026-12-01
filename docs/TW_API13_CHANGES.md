@@ -11,6 +11,7 @@
 ## Changes
 
 - Added Taiwan Traditional Chinese interface resources, localized the manifest, and mapped Dalamud's `tw` to `zh-TW`. The neutral resources provide the English interface.
+- Traditional Chinese kept-English decisions (2026-12-01): replaced `Teleport` with `傳送` in `Hunty/Resources/Language.zh-TW.resx` (`Teleport plugin is not responding` → `傳送插件沒有回應`).
 
 ## Build and package
 
@@ -38,6 +39,8 @@ Earlier deployed copy (manifest file dated 2026-08-12; not redeployed on 2026-11
 Confirmed in game: Not recorded.
 
 Pending: load Hunty in the Taiwan client with Dalamud's language set to `tw` and check the translated windows, command help, and teleport error. Switch Dalamud to English and verify that those strings return to English.
+
+Pending (kept-English decisions): with Dalamud's language set to `tw`, verify the teleport error reads `傳送插件沒有回應`, and reverts to `Teleport plugin is not responding` under English.
 
 ## Rebase policy
 

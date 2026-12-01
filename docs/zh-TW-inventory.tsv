@@ -39,7 +39,7 @@ a5bb6975f2	Hunty/Resources/Language.resx	64	translate	P1	About		關於
 57c5aa3efd	Hunty/Resources/Language.resx	76	translate	P1	Version:		版本：	
 6d4999d57c	Hunty/Resources/Language.resx	79	translate	P1	Discord:		Discord：	
 de54b2c8bf	Hunty/Resources/Language.resx	82	translate	P1	Author:		作者：	
-fdde3a3fa1	Hunty/Resources/Language.resx	85	translate	P1	Teleport plugin is not responding	!Teleport=傳送#Addon:186:0;plugin=插件#glossary	Teleport 插件沒有回應	
+fdde3a3fa1	Hunty/Resources/Language.resx	85	translate	P1	Teleport plugin is not responding	Teleport=傳送#Addon:186:0;plugin=插件#glossary	傳送插件沒有回應	
 8937a2b088	Hunty/Resources/Language.resx	88	translate	P1	Hunty Companion	!Companion=搭檔#Addon:3511:0	Hunty Companion	plugin feature name, kept
 0777be3aaf	Hunty/Resources/Language.resx	91	translate	P1	Configuration		設定	
 63bfcb80bc	Hunty/Resources/Language.resx	94	translate	P1	Hunty XL		Hunty XL	plugin feature name, kept
